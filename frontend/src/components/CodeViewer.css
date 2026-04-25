@@ -1,0 +1,126 @@
+.code-viewer {
+  background: #0f172a;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  margin: 1rem 0;
+  border: 1px solid #334155;
+}
+
+.code-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  background: #0f172a;
+  border-bottom: 1px solid #334155;
+}
+
+.code-title {
+  font-weight: 600;
+  color: #cbd5e1;
+  font-size: 0.9rem;
+}
+
+.code-language {
+  background: #1e3a8a;
+  color: #93c5fd;
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-left: auto;
+}
+
+.copy-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background: #1e3a8a;
+  color: #93c5fd;
+  border: none;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.copy-btn:hover {
+  background: #2563eb;
+  color: #dbeafe;
+}
+
+.code-content {
+  margin: 0;
+  padding: 1rem;
+  overflow-x: auto;
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #cbd5e1;
+}
+
+.code-line {
+  display: flex;
+  align-items: flex-start;
+}
+
+.line-number {
+  color: #64748b;
+  user-select: none;
+  padding-right: 1.5rem;
+  min-width: 2.5rem;
+  text-align: right;
+  font-weight: 500;
+}
+
+.line-content {
+  flex: 1;
+  word-break: break-all;
+  white-space: pre-wrap;
+}
+
+/* Syntax highlighting for common patterns */
+.code-content code {
+  color: #cbd5e1;
+}
+
+/* Scrollbar styling */
+.code-content::-webkit-scrollbar {
+  height: 8px;
+}
+
+.code-content::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+.code-content::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+
+.code-content::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+@media (max-width: 768px) {
+  .code-header {
+    flex-wrap: wrap;
+  }
+
+  .code-language {
+    margin-left: 0;
+  }
+
+  .code-content {
+    font-size: 0.75rem;
+    padding: 0.75rem;
+  }
+
+  .line-number {
+    padding-right: 1rem;
+    min-width: 2rem;
+  }
+}

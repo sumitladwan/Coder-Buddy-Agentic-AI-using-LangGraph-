@@ -1,0 +1,94 @@
+.step-card {
+  padding: 1rem;
+  background: #1e293b;
+}
+
+.step-reasoning {
+  margin-bottom: 1rem;
+}
+
+.step-reasoning h4 {
+  margin: 0 0 0.5rem 0;
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.step-reasoning p {
+  margin: 0;
+  color: #cbd5e1;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.execution-result {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #0f172a;
+  border-radius: 0.5rem;
+  border-left: 4px solid #475569;
+}
+
+.result-status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.result-status.success {
+  background: #064e3b;
+  color: #6ee7b7;
+  border-left-color: #10b981;
+}
+
+.result-status.error {
+  background: #7f1d1d;
+  color: #fecaca;
+  border-left-color: #dc2626;
+}
+
+.result-output,
+.result-error {
+  margin: 1rem 0;
+}
+
+.result-output h4,
+.result-error h4 {
+  margin: 0 0 0.5rem 0;
+  color: #cbd5e1;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.result-output pre,
+.result-error pre {
+  margin: 0;
+  padding: 0.75rem;
+  background: #0f172a;
+  color: #cbd5e1;
+  border-radius: 0.25rem;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  font-family: 'Monaco', 'Courier New', monospace;
+}
+
+.result-time {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #94a3b8;
+  font-size: 0.9rem;
+  margin-top: 0.75rem;
+}
+
+@media (max-width: 768px) {
+  .step-card {
+    padding: 1rem 0.75rem;
+  }
+}
